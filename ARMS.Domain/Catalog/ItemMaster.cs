@@ -6,7 +6,7 @@ namespace Domain.Catalog
 {
     public class ItemMaster : BaseEntity
 
-    public class ItemMaster : BaseEntity
+    
 
     {
         public string SKU { get; private set; }
