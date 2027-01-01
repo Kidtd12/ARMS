@@ -1,8 +1,6 @@
 <Solution>
   <Folder Name="/API/">
     <Project Path="ARMS.API/ARMS.API.csproj" />
-        <Project Path="ARMS.API/ARMS.API.csproj" />
-
   </Folder>
   <Folder Name="/Application/">
     <Project Path="ARMS.Application/ARMS.Application.csproj" />
